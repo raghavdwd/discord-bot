@@ -14,9 +14,11 @@ A simple Discord bot powered by [Discord.js](https://discord.js.org/) and [OpenR
 
 ## Setup
 
+### Local Development
+
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/raghavdwd/discord-bot
    cd discord-bot
    ```
 
@@ -38,6 +40,18 @@ A simple Discord bot powered by [Discord.js](https://discord.js.org/) and [OpenR
    For development with auto-reload:
    ```bash
    pnpm dev
+   ```
+
+### Docker Deployment
+
+1. Build the Docker image:
+   ```bash
+   docker build -t discord-bot .
+   ```
+
+2. Run the container (make sure your `.env` file is configured):
+   ```bash
+   docker run -d --name my-discord-bot --env-file .env discord-bot
    ```
 
 ## License
